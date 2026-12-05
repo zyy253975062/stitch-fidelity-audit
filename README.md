@@ -13,9 +13,9 @@
 
 ## 第一次使用
 
-1. **下载并打开工作区。** 接受 GitHub 仓库邀请后，打开仓库并选 `Code` → `Download ZIP`，或者用 Git 克隆。解压后，在 Codex 打开包含 `README.md`、`AGENTS.md` 和 `package.json` 的文件夹。使用分享压缩包时也打开这一层。
+1. **下载并打开工作区。** 在公开的 GitHub 仓库选 `Code` → `Download ZIP`，也可以用 Git 克隆。下载无需 GitHub 账号。解压后，在 Codex 打开包含 `README.md`、`AGENTS.md` 和 `package.json` 的文件夹。使用分享压缩包时也打开这一层。
 2. **准备本机环境。** 需要 Node.js 20+、npm 和 Google Chrome。第一次运行时，Codex 可以在这个文件夹里执行 `npm ci` 安装锁定的 Playwright 依赖。
-3. **直接发链接。** Codex 会先检查 Stitch MCP。收到连接提醒时，在 Codex 的 MCP servers 里添加 Streamable HTTP 服务 `https://stitch.googleapis.com/mcp`。用自己的 Stitch 账号授权。如果使用 API Key，在本机配置 `X-Goog-Api-Key` 请求头。GitHub 邀请只授予仓库访问权限，别人分享的 Stitch 项目需要另行授予读取权限。配置完成后回到当前聊天说「已配置，继续」，Codex 会重试刚才的链接。[Stitch MCP 官方设置](https://stitch.google.com/docs/mcp/setup) · [Codex MCP 指南](https://learn.chatgpt.com/docs/extend/mcp)
+3. **直接发链接。** Codex 会先检查 Stitch MCP。收到连接提醒时，在 Codex 的 MCP servers 里添加 Streamable HTTP 服务 `https://stitch.googleapis.com/mcp`。用自己的 Stitch 账号授权。如果使用 API Key，在本机配置 `X-Goog-Api-Key` 请求头。验收别人分享的 Stitch 项目时，你的 Stitch 账号需要有项目读取权限。配置完成后回到当前聊天说「已配置，继续」，Codex 会重试刚才的链接。[Stitch MCP 官方设置](https://stitch.google.com/docs/mcp/setup) · [Codex MCP 指南](https://learn.chatgpt.com/docs/extend/mcp)
 
 ## 以后怎么发链接
 
